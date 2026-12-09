@@ -1,0 +1,29 @@
+name: Bundle Content
+
+on:
+  workflow_dispatch:
+
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Run bundle_content.py
+        run: python scripts/bundle_content.py
+
+      - name: Upload bundled output
+        uses: actions/upload-artifact@v4
+        with:
+          name: bundled-content
+          path: |
+            *.zip
+            dist/**
+            out/**
+          if-no-files-found: warn
