@@ -84,7 +84,7 @@ jobs:
                   path: src/CutTheRopeDX.Browser/wwwroot/content
                   key: web-content-${{ steps.ffmpeg.outputs.tag }}-${{ needs.content.outputs.cache-key }}-${{ hashFiles('scripts/build_web_content.py', 'scripts/webcontent/**/*.py') }}
                   restore-keys: |
-                      web-content-${{ steps.ffmpeg.outputs.tag }}-
+                      web-content-v2-${{ steps.ffmpeg.outputs.tag }}-${{ needs.content.outputs.cache-key }}
 
             # --require-video makes a missing or unusable ffmpeg fail the deploy rather than
             # warn: a published build silently losing its cutscenes is the bug this had.
