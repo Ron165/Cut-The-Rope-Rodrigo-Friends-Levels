@@ -39,7 +39,7 @@ jobs:
             - name: Compute cache key
               id: key
               run: |
-                  echo "value=raw-content-${{ hashFiles('content/file_manifest.json', 'content/Builder/Assets/**/*.cs', 'content/Builder/Commands/**/*.cs') }}" >> "$GITHUB_OUTPUT"
+                  echo "value=raw-content-${{ hashFiles('content/file_manifest.json', 'content/Builder/Assets/**/*.cs', 'content/Builder/Commands/**/*.cs', 'content/images/**') }}" >> "$GITHUB_OUTPUT"
                   {
                       echo "path<<EOF"
                       echo "content/images"
