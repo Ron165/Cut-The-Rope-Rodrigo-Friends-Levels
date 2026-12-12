@@ -1,18 +1,24 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" />
-    </layer>
-    <layer name="Objects">
-        <candy x="228" y="138" />
-        <target x="83" y="389" />
-        <grab x="148" y="166" length="290" wheel="false" radius="-1" moveLength="110" moveVertical="true" moveOffset="110" spider="false" />
-        <grab x="226" y="56" length="50" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <spike4 x="188" y="464" angle="0" size="4" />
-        <star x="186" y="437" timeout="-1" />
-        <spike1 x="150" y="344" angle="0" size="1" />
-        <star x="172" y="436" timeout="-1" />
-        <star x="203" y="436" timeout="-1" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="520" height="480" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <transporter x="32" y="32" velocity="10" direction="forward" length="450" width="50" angle="0" type="manual" />
+    <grab x="416" y="32" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <candy x="448" y="96" isDriven="false" candyNumber="0" />
+    <rotatedCircle x="96" y="128" size="110" handleAngle="0" oneHandle="false" />
+    <bubble x="128" y="288" />
+    <pump x="128" y="192" angle="90" />
+    <star x="224" y="224" timeout="-1" />
+    <star x="128" y="448" timeout="-1" />
+    <pump x="32" y="352" angle="0" />
+    <pump x="288" y="160" angle="75" />
+    <pump x="352" y="160" angle="75" />
+    <pump x="416" y="160" angle="75" />
+    <pump x="480" y="128" angle="105" />
+    <star x="448" y="160" timeout="-1" />
+    <target x="448" y="384" />
+  </layer>
 </map>

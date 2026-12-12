@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<map>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" levelName="Shoot!" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <bomb x="256" y="288" bombNumber="0" />
+    <bomb x="64" y="288" bombNumber="1" />
+    <bomb x="64" y="352" bombNumber="2" />
+    <bomb x="256" y="352" bombNumber="3" />
+    <grab x="256" y="192" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" bombed="true" bombNumber="0" />
+    <grab x="64" y="192" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" bombed="true" bombNumber="1" />
+    <grab x="256" y="288" length="50" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="false" bombed="true" bombNumber="3" />
+    <grab x="64" y="288" length="50" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="false" bombed="true" bombNumber="2" />
+    <candy x="64" y="160" isDriven="false" candyNumber="0" />
+    <grab x="160" y="128" length="120" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <target x="224" y="32" />
+    <star x="256" y="128" timeout="-1" />
+    <star x="256" y="160" timeout="-1" />
+    <star x="256" y="96" timeout="-1" />
+    <bubble x="256" y="160" />
+  </layer>
+</map>

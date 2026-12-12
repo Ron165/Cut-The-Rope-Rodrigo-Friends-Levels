@@ -1,23 +1,27 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="640" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
-    </layer>
-    <layer name="Objects">
-        <bubble x="109" y="257" />
-        <pump x="66" y="72" angle="50" />
-        <star x="208" y="191" timeout="-1" />
-        <star x="385" y="195" timeout="-1" />
-        <star x="546" y="192" timeout="-1" />
-        <target x="458" y="416" />
-        <candy x="111" y="174" />
-        <grab x="113" y="83" length="50" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <pump x="161" y="72" angle="50" />
-        <pump x="258" y="73" angle="50" />
-        <pump x="349" y="73" angle="50" />
-        <grab x="47" y="154" length="460" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" />
-        <pump x="437" y="73" angle="50" />
-        <spike4 x="582" y="203" angle="90" size="4" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <pipe x="32" y="352" angle="0" />
+    <pipe x="288" y="352" angle="-120" />
+    <bouncer2 x="192" y="416" size="2" angle="0" />
+    <pipe x="192" y="192" angle="150" />
+    <pump x="64" y="448" angle="-90" />
+    <bubble x="32" y="192" />
+    <pauseSwitcher x="192" y="288" />
+    <rocket x="32" y="64" angle="0" impulse="32.5" impulseFactor="0.6" time="9" isRotatable="false" />
+    <bouncer1 x="64" y="32" size="1" angle="150" />
+    <bouncer1 x="128" y="0" size="1" angle="165" />
+    <bouncer2 x="224" y="0" size="2" angle="180" />
+    <bouncer2 x="320" y="32" size="2" angle="-120" />
+    <target x="288" y="96" />
+    <pump x="128" y="160" angle="-30" />
+    <candy x="32" y="256" isDriven="false" candyNumber="0" />
+    <star x="128" y="224" timeout="-1" />
+    <star x="32" y="192" timeout="-1" />
+    <star x="96" y="64" timeout="-1" />
+  </layer>
 </map>

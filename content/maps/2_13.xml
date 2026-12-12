@@ -1,22 +1,29 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="640" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
-    </layer>
-    <layer name="Objects">
-        <bubble x="210" y="315" />
-        <bubble x="311" y="420" />
-        <grab x="312" y="318" length="100" wheel="false" gun="false" radius="80" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" />
-        <bubble x="311" y="210" />
-        <star x="403" y="167" timeout="-1" />
-        <star x="216" y="314" timeout="-1" />
-        <star x="410" y="313" timeout="-1" />
-        <target x="318" y="41" />
-        <bubble x="239" y="242" />
-        <bubble x="239" y="387" />
-        <grab x="231" y="35" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <candy x="315" y="121" />
-        <grab x="416" y="35" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="840" height="480" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" water="240" />
+  </layer>
+  <layer name="Objects">
+    <target x="128" y="64" />
+    <grab x="128" y="224" length="100" wheel="true" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <transporter x="96" y="224" velocity="10" direction="forward" length="710" width="50" angle="0" type="manual" />
+    <candy x="96" y="352" isDriven="false" candyNumber="0" />
+    <candy x="256" y="352" isDriven="false" candyNumber="1" />
+    <grab x="288" y="224" length="100" wheel="true" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="false" candyNumber="1" />
+    <star x="384" y="448" timeout="-1" />
+    <target x="800" y="96" />
+    <bubble x="192" y="416" />
+    <star x="704" y="448" timeout="-1" />
+    <load x="608" y="352" />
+    <spike4 x="736" y="224" angle="90" size="4" toggled="false" />
+    <spike2 x="352" y="416" angle="105" size="2" toggled="false" />
+    <spike2 x="416" y="416" angle="75" size="2" toggled="false" />
+    <load x="256" y="352" />
+    <star x="416" y="96" timeout="-1" />
+    <spike2 x="352" y="64" angle="90" size="2" toggled="false" path="0,0,-128,0" moveSpeed="50" />
+    <spike2 x="480" y="64" angle="90" size="2" toggled="false" path="0,0,-128,0" moveSpeed="50" />
+    <bubble x="800" y="320" />
+    <load x="96" y="352" />
+  </layer>
 </map>

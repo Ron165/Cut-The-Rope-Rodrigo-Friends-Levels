@@ -1,21 +1,21 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" />
-    </layer>
-    <layer name="Objects">
-        <target x="162" y="430" />
-        <grab x="101" y="271" length="100" wheel="false" radius="45" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="36" y="148" length="100" wheel="false" radius="45" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="291" y="149" length="100" wheel="false" radius="45" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="227" y="273" length="100" wheel="false" radius="45" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <candy x="159" y="159" />
-        <star x="96" y="379" timeout="-1" />
-        <star x="29" y="246" timeout="-1" />
-        <star x="225" y="377" timeout="-1" />
-        <grab x="98" y="79" length="90" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="226" y="80" length="90" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="162" y="34" length="100" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="480" height="480" levelName="Magic teleportation" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <candy x="96" y="288" isDriven="false" candyNumber="0" />
+    <grab x="64" y="160" length="130" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <pump x="64" y="384" angle="-90" />
+    <target x="416" y="192" targetType="15" />
+    <sock x="64" y="192" group="0" angle="90" />
+    <sock x="320" y="320" group="0" angle="-105" />
+    <bubble x="288" y="288" />
+    <sock x="288" y="128" group="1" angle="75" />
+    <sock x="416" y="416" group="1" angle="-90" />
+    <star x="64" y="224" timeout="-1" />
+    <star x="288" y="288" timeout="-1" />
+    <star x="416" y="384" timeout="-1" />
+  </layer>
 </map>

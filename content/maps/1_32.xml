@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<map>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" levelName="Don't cut the chain" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <grab x="160" y="128" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="false" />
+    <candy x="128" y="224" isDriven="false" candyNumber="0" />
+    <transporter x="32" y="32" velocity="10" direction="forward" length="250" width="50" angle="0" type="manual" />
+    <star x="160" y="352" timeout="-1" />
+    <star x="160" y="384" timeout="-1" />
+    <star x="160" y="320" timeout="-1" />
+    <target x="160" y="416" />
+    <grab x="192" y="32" length="30" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" axeNumber="0" />
+    <axe x="224" y="96" axeNumber="0" />
+  </layer>
+</map>

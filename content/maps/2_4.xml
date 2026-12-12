@@ -1,22 +1,25 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" />
-    </layer>
-    <layer name="Objects">
-        <grab x="67" y="254" length="100" wheel="false" radius="30" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="133" y="252" length="100" wheel="false" radius="30" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <target x="237" y="98" />
-        <grab x="264" y="251" length="100" wheel="false" radius="30" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <pump x="29" y="333" angle="0" />
-        <candy x="109" y="154" />
-        <grab x="70" y="62" length="100" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="164" y="62" length="100" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <star x="33" y="281" timeout="-1" />
-        <star x="291" y="285" timeout="-1" />
-        <star x="236" y="394" timeout="-1" />
-        <bubble x="235" y="394" />
-        <grab x="198" y="253" length="100" wheel="false" radius="30" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" levelName="2_4" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <grab x="37" y="3" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <candy x="34" y="123" candyNumber="0" />
+    <bouncer2 x="32" y="448" size="2" angle="0" />
+    <sock x="192" y="320" group="0" angle="0" />
+    <sock x="128" y="320" group="0" angle="180" />
+    <bouncer2 x="288" y="448" size="2" angle="0" />
+    <pipe x="32" y="320" angle="-90" />
+    <pipe x="288" y="320" angle="90" />
+    <pauseSwitcher x="160" y="160" />
+    <rocket x="32" y="224" angle="90" impulse="20" impulseFactor="0.6" time="5" isRotatable="false" />
+    <star x="32" y="416" timeout="-1" />
+    <star x="288" y="416" timeout="-1" />
+    <pipe x="288" y="64" angle="-90" />
+    <target x="160" y="64" />
+    <star x="288" y="128" timeout="-1" />
+    <bubble x="283" y="202" />
+  </layer>
 </map>

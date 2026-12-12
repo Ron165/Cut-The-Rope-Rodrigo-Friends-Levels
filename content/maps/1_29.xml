@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<map>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" levelName="A mechanical hand" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <hand x="160" y="128" segmentsCount="2" segment1Angle="0" segment1Length="115" segment1Rotatable="true" segment2Angle="90" segment2Length="60" segment2Rotatable="false" />
+    <hand x="160" y="128" segmentsCount="2" segment1Angle="180" segment1Length="115" segment1Rotatable="true" segment2Angle="90" segment2Length="60" segment2Rotatable="false" />
+    <star x="160" y="256" timeout="-1" />
+    <bubble x="160" y="256" />
+    <hand x="160" y="352" segmentsCount="1" segment1Angle="180" segment1Length="130" segment1Rotatable="true" />
+    <star x="32" y="288" timeout="-1" />
+    <star x="288" y="320" timeout="-1" />
+    <target x="288" y="416" />
+    <candy x="64" y="192" isDriven="false" candyNumber="0" />
+  </layer>
+</map>

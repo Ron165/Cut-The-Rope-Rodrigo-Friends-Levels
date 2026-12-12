@@ -1,18 +1,19 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" />
-    </layer>
-    <layer name="Objects">
-        <candy x="158" y="187" />
-        <target x="262" y="362" />
-        <grab x="161" y="315" length="93" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="289" y="186" length="105" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="162" y="57" length="93" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="33" y="186" length="105" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <star x="159" y="226" timeout="-1" />
-        <star x="32" y="312" timeout="-1" />
-        <star x="161" y="434" timeout="-1" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" levelName="Don't spike me!" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <grab x="160" y="0" length="98" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <candy x="256" y="64" isDriven="false" candyNumber="0" />
+    <star x="64" y="128" timeout="-1" />
+    <grab x="160" y="160" length="100" wheel="false" gun="false" radius="75" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <spike1 x="160" y="192" angle="0" size="1" toggled="false" />
+    <spike1 x="160" y="320" angle="0" size="1" toggled="false" />
+    <grab x="160" y="288" length="100" wheel="false" gun="false" radius="75" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <star x="256" y="224" timeout="-1" />
+    <star x="64" y="352" timeout="-1" />
+    <target x="256" y="352" />
+  </layer>
 </map>

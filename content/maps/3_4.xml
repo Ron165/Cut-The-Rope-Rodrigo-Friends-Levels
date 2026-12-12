@@ -1,18 +1,23 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" />
-    </layer>
-    <layer name="Objects">
-        <target x="63" y="54" />
-        <bubble x="266" y="421" />
-        <candy x="41" y="431" />
-        <grab x="48" y="290" length="100" wheel="false" radius="-1" moveLength="220" moveVertical="false" moveOffset="0" spider="false" />
-        <star x="195" y="168" timeout="-1" />
-        <star x="129" y="199" timeout="-1" />
-        <star x="253" y="142" timeout="-1" />
-        <spike4 x="205" y="125" angle="160" size="4" />
-        <spike4 x="150" y="234" angle="160" size="4" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <grab x="106" y="192" length="100" wheel="false" gun="false" radius="100" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <bubble x="268" y="160" />
+    <pump x="291" y="54" angle="120" />
+    <bouncer1 x="268" y="314" size="1" angle="0" />
+    <bouncer2 x="105" y="396" size="2" angle="0" />
+    <sock x="195" y="55" group="0" angle="75" />
+    <candy x="269" y="255" isDriven="false" candyNumber="0" />
+    <target x="199" y="344" />
+    <star x="203" y="82" timeout="-1" />
+    <star x="33" y="328" timeout="-1" />
+    <sock x="24" y="408" group="0" angle="-90" />
+    <star x="207" y="311" timeout="-1" />
+    <spike3 x="232" y="245" angle="90" size="3" toggled="false" />
+    <pump x="267" y="372" angle="-90" />
+  </layer>
 </map>

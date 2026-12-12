@@ -1,21 +1,19 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" />
-    </layer>
-    <layer name="Objects">
-        <candy x="164" y="146" />
-        <target x="271" y="428" />
-        <grab x="67" y="46" length="105" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="260" y="45" length="105" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="258" y="149" length="145" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="67" y="229" length="165" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="259" y="230" length="165" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <spike1 x="268" y="384" angle="0" size="1" />
-        <spike1 x="159" y="241" angle="90" size="1" />
-        <star x="257" y="183" timeout="-1" />
-        <star x="256" y="335" timeout="-1" />
-        <star x="161" y="419" timeout="-1" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" levelName="Beat the beat" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <grab x="156" y="100" length="75" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <candy x="224" y="96" isDriven="false" candyNumber="0" />
+    <rotatedCircle x="160" y="192" size="110" handleAngle="0" oneHandle="false" />
+    <rotatedCircle x="64" y="96" size="65" handleAngle="-45" oneHandle="false" />
+    <rotatedCircle x="256" y="96" size="65" handleAngle="45" oneHandle="false" />
+    <star x="32" y="352" timeout="-1" />
+    <target x="160" y="0" />
+    <bubble x="160" y="416" />
+    <star x="160" y="416" timeout="-1" />
+    <star x="288" y="352" timeout="-1" />
+  </layer>
 </map>

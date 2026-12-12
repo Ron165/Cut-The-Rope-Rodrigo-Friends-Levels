@@ -1,20 +1,19 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
-    </layer>
-    <layer name="Objects">
-        <candy x="160" y="263" />
-        <target x="159" y="40" />
-        <bubble x="161" y="262" />
-        <bubble x="160" y="352" />
-        <grab x="35" y="355" length="150" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="288" y="356" length="150" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="288" y="258" length="140" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="35" y="260" length="140" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <star x="160" y="109" timeout="-1" />
-        <star x="161" y="433" timeout="-1" />
-        <star x="209" y="182" timeout="-1" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" levelName="Am I in a chinese revolution?" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <lantern x="64" y="64" candyCaptured="true" />
+    <lantern x="160" y="64" candyCaptured="true" />
+    <lantern x="256" y="64" candyCaptured="true" />
+    <lantern x="160" y="352" candyCaptured="true" />
+    <ghost x="160" y="288" grab="true" bubble="true" bouncer="false" radius="110" angle="0" />
+    <bouncer1 x="64" y="320" size="1" angle="30" />
+    <star x="256" y="256" timeout="-1" />
+    <star x="160" y="416" timeout="-1" />
+    <star x="160" y="160" timeout="-1" />
+    <target x="64" y="384" />
+  </layer>
 </map>

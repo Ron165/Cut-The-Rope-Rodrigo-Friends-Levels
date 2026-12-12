@@ -1,19 +1,23 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="640" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
-    </layer>
-    <layer name="Objects">
-        <candy x="402" y="351" />
-        <target x="234" y="61" />
-        <bubble x="247" y="410" />
-        <grab x="330" y="128" length="210" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
-        <grab x="224" y="126" length="275" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
-        <bubble x="325" y="418" />
-        <bubble x="403" y="412" />
-        <star x="404" y="287" timeout="-1" />
-        <star x="235" y="193" timeout="-1" />
-        <star x="326" y="418" timeout="-1" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="480" height="480" levelName="Jumpin' jump it" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <candy x="64" y="320" isDriven="false" candyNumber="0" />
+    <bubble x="64" y="160" />
+    <bouncer2 x="64" y="384" size="2" angle="0" />
+    <pump x="64" y="448" angle="-90" />
+    <star x="64" y="224" timeout="-1" />
+    <bouncer2 x="64" y="64" size="2" angle="150" />
+    <sock x="128" y="64" group="0" angle="90" />
+    <sock x="320" y="192" group="0" angle="180" />
+    <bouncer1 x="288" y="384" size="1" angle="45" />
+    <star x="256" y="64" timeout="-1" />
+    <bouncer2 x="448" y="384" size="2" angle="-45" />
+    <bubble x="416" y="320" />
+    <star x="416" y="320" timeout="-1" />
+    <target x="416" y="32" />
+  </layer>
 </map>

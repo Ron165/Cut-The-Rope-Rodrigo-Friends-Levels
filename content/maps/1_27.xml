@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<map>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" levelName="A rocket firework" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <grab x="160" y="256" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="true" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <candy x="96" y="256" isDriven="false" candyNumber="0" />
+    <star x="224" y="320" timeout="-1" />
+    <rocket x="224" y="384" angle="0" impulse="20" impulseFactor="0.6" time="-1" isRotatable="false" />
+    <star x="64" y="384" timeout="-1" />
+    <star x="64" y="96" timeout="-1" />
+    <target x="160" y="32" />
+  </layer>
+</map>

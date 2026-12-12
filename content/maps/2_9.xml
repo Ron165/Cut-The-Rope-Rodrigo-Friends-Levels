@@ -1,60 +1,22 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="640" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
-    </layer>
-    <layer name="Objects">
-        <candy x="250" y="125" />
-        <target x="318" y="431" />
-        <grab x="249" y="46" length="40" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="317" y="225" length="70" wheel="false" gun="false" radius="80" moveLength="-1" moveVertical="false" moveOffset="0" spider="true" part="L" />
-        <spike1 x="375" y="406" angle="90" size="1" />
-        <spike1 x="256" y="407" angle="90" size="1" />
-        <tutorialText x="211" y="300" locale="en" text="TUTORIAL_LVL_2_9_01" width="240" />
-        <tutorial09 x="194" y="335" locale="en" moveSpeed="100" rotateSpeed="100" />
-        <star x="268" y="223" timeout="-1" />
-        <star x="410" y="287" timeout="-1" />
-        <star x="317" y="377" timeout="-1" />
-    </layer>
-    <layer name="Ru">
-        <tutorialText x="48" y="271" locale="ru" text="TUTORIAL_LVL_2_9_01" width="200" />
-        <tutorial09 x="35" y="317" locale="ru" moveSpeed="100" rotateSpeed="100" />
-    </layer>
-    <layer name="Fr">
-        <tutorialText x="56" y="299" locale="fr" text="TUTORIAL_LVL_2_9_01" width="240" />
-        <tutorial09 x="39" y="334" locale="fr" moveSpeed="100" rotateSpeed="100" />
-    </layer>
-    <layer name="De">
-        <tutorialText x="79" y="287" locale="de" text="TUTORIAL_LVL_2_9_01" width="170" />
-        <tutorial09 x="150" y="276" locale="de" moveSpeed="100" rotateSpeed="100" />
-    </layer>
-    <layer name="It">
-        <tutorial09 x="42" y="326" locale="it" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="62" y="288" locale="it" text="TUTORIAL_LVL_2_9_01" width="200" />
-    </layer>
-    <layer name="Ja">
-        <tutorial09 x="67" y="331" locale="ja" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="80" y="287" locale="ja" text="TUTORIAL_LVL_2_9_01" width="180" />
-    </layer>
-    <layer name="Es">
-        <tutorial09 x="43" y="331" locale="es" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="61" y="288" locale="es" text="TUTORIAL_LVL_2_9_01" width="200" />
-    </layer>
-    <layer name="Zh">
-        <tutorial09 x="67" y="328" locale="zh" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="70" y="294" locale="zh" text="TUTORIAL_LVL_2_9_01" width="200" />
-    </layer>
-    <layer name="Ko">
-        <tutorial09 x="53" y="333" locale="ko" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="75" y="295" locale="ko" text="TUTORIAL_LVL_2_9_01" width="180" />
-    </layer>
-    <layer name="Br">
-        <tutorial09 x="47" y="330" locale="pt_br" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="71" y="287" locale="pt_br" text="TUTORIAL_LVL_2_9_01" width="200" />
-    </layer>
-    <layer name="Nl">
-        <tutorial09 x="51" y="322" locale="nl" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="61" y="288" locale="nl" text="TUTORIAL_LVL_2_9_01" width="200" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="640" height="480" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <hand x="416" y="256" segmentsCount="5" segment1Angle="180" segment1Length="120" segment1Rotatable="true" segment2Angle="180" segment2Length="75" segment2Rotatable="true" segment3Angle="-135" segment3Length="50" segment3Rotatable="true" segment4Angle="180" segment4Length="80" segment4Rotatable="true" segment5Angle="135" segment5Length="70" segment5Rotatable="true" />
+    <ants x="192" y="352" path="-64,64,64,64,256,64,384,-64,256,-128,352,-192,256,-288,128,-192,96,-288,0,-256,-64,-320,-160,-256" moveSpeed="100" />
+    <sock x="544" y="416" group="0" angle="-90" />
+    <sock x="256" y="160" group="0" angle="90" />
+    <pauseSwitcher x="96" y="128" />
+    <rocket x="256" y="320" angle="0" impulse="20" impulseFactor="0.6" time="-1" isRotatable="false" />
+    <sock x="576" y="96" group="1" angle="180" />
+    <sock x="352" y="32" group="1" angle="90" />
+    <star x="256" y="224" timeout="-1" />
+    <star x="352" y="96" timeout="-1" />
+    <star x="64" y="192" timeout="-1" />
+    <target x="64" y="416" />
+    <candy x="64" y="256" isDriven="false" candyNumber="0" />
+  </layer>
 </map>

@@ -1,22 +1,19 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
-    </layer>
-    <layer name="Objects">
-        <candy x="85" y="112" />
-        <target x="56" y="414" />
-        <grab x="163" y="114" length="150" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="86" y="46" length="45" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="163" y="45" length="120" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="164" y="192" length="170" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <spike4 x="98" y="228" angle="-" size="4" />
-        <spike4 x="221" y="355" angle="0" size="4" />
-        <star x="260" y="229" timeout="-1" />
-        <star x="58" y="279" timeout="-1" />
-        <star x="189" y="416" timeout="-1" />
-        <pump x="260" y="410" angle="180" />
-        <spike2 x="304" y="402" angle="90" size="2" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" levelName="2_5" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <target x="160" y="224" />
+    <grab x="160" y="256" length="100" wheel="true" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="true" kicked="false" hidePath="false" invisible="false" />
+    <candy x="224" y="288" candyNumber="0" />
+    <rocket x="160" y="352" angle="180" impulse="20" impulseFactor="0.6" time="18" isRotatable="false" />
+    <star x="32" y="256" timeout="-1" />
+    <star x="160" y="64" timeout="-1" path="RC60" moveSpeed="80" />
+    <star x="288" y="128" timeout="-1" path="-32,96,96,96,128,0" moveSpeed="70" />
+    <pump x="32" y="321" angle="-90" />
+    <pump x="56" y="37" angle="15" />
+    <pump x="284" y="306" angle="105" />
+  </layer>
 </map>

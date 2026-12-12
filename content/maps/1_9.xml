@@ -1,18 +1,20 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" />
-    </layer>
-    <layer name="Objects">
-        <candy x="161" y="350" />
-        <target x="163" y="67" />
-        <grab x="243" y="290" length="120" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="83" y="401" length="90" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <bubble x="165" y="421" />
-        <grab x="165" y="123" length="200" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <star x="97" y="294" timeout="-1" />
-        <star x="166" y="422" timeout="-1" />
-        <star x="97" y="228" timeout="-1" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" levelName="Caution: eletric!" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <grab x="160" y="160" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <candy x="192" y="256" isDriven="false" candyNumber="0" />
+    <pump x="96" y="256" angle="0" />
+    <bubble x="256" y="192" />
+    <electro x="96" y="96" initialDelay="0.0" offTime="4" onTime="3" angle="-165" size="5" />
+    <bubble x="64" y="192" />
+    <star x="192" y="64" timeout="-1" />
+    <star x="96" y="128" timeout="-1" />
+    <grab x="128" y="384" length="100" wheel="false" gun="false" radius="50" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <star x="128" y="448" timeout="-1" />
+    <target x="64" y="448" />
+  </layer>
 </map>

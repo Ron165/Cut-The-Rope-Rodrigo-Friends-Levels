@@ -1,19 +1,22 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" mapOffsetY="-20" />
-    </layer>
-    <layer name="Objects">
-        <target x="157" y="436" />
-        <candy x="104" y="162" />
-        <star x="41" y="176" timeout="-1" />
-        <star x="134" y="254" timeout="-1" />
-        <star x="234" y="352" timeout="-1" />
-        <grab x="107" y="68" length="60" wheel="false" radius="-1" moveLength="90" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="105" y="161" length="60" wheel="false" radius="-1" moveLength="90" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="108" y="315" length="60" wheel="false" radius="60" moveLength="90" moveVertical="false" moveOffset="0" spider="false" />
-        <spike4 x="298" y="373" angle="270" size="4" />
-        <spike2 x="71" y="108" angle="270" size="2" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <target x="194" y="396" />
+    <star x="273" y="361" timeout="-1" />
+    <star x="62" y="224" timeout="-1" />
+    <star x="279" y="115" timeout="-1" />
+    <bubble x="272" y="343" />
+    <bubble x="81" y="327" />
+    <pump x="136" y="83" angle="75" />
+    <pump x="23" y="232" angle="0" />
+    <pump x="299" y="59" angle="105" />
+    <candy x="72" y="328" isDriven="false" candyNumber="0" />
+    <pump x="206" y="74" angle="75" />
+    <spike2 x="276" y="383" angle="0" size="2" toggled="false" />
+    <steamTube x="267" y="431" angle="0" />
+  </layer>
 </map>

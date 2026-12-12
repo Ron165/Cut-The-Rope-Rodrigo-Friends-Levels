@@ -1,21 +1,23 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" />
-    </layer>
-    <layer name="Objects">
-        <candy x="215" y="210" />
-        <target x="190" y="322" />
-        <pump x="284" y="208" angle="-180" />
-        <grab x="222" y="82" length="90" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <grab x="101" y="209" length="95" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" />
-        <star x="99" y="253" timeout="-1" />
-        <star x="98" y="345" timeout="-1" />
-        <star x="98" y="82" timeout="-1" />
-        <pump x="37" y="343" angle="0" />
-        <spike1 x="37" y="257" angle="0" size="1" />
-        <bubble x="97" y="144" />
-        <spike4 x="220" y="256" angle="0" size="4" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="960" levelName="2_3" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" water="300" />
+  </layer>
+  <layer name="Objects">
+    <target x="198" y="829" />
+    <candy x="160" y="64" candyNumber="0" />
+    <bouncer2 x="160" y="192" size="2" angle="0" />
+    <hand x="160" y="320" segmentsCount="1" segment1Angle="0" segment1Length="190" segment1Rotatable="true" />
+    <pipe x="30" y="486" angle="0" />
+    <ghost x="32" y="320" grab="true" bubble="true" bouncer="false" radius="50" angle="0" />
+    <star x="32" y="384" timeout="-1" />
+    <bubble x="32" y="384" />
+    <hand x="220" y="584" segmentsCount="1" segment1Angle="0" segment1Length="185" segment1Rotatable="true" />
+    <bubble x="224" y="672" />
+    <star x="224" y="288" timeout="-1" />
+    <hand x="192" y="544" segmentsCount="1" segment1Angle="0" segment1Length="100" segment1Rotatable="true" />
+    <star x="121" y="767" timeout="-1" />
+    <ants x="119" y="579" path="-16,112,-4,202,72,272" moveSpeed="100" />
+  </layer>
 </map>

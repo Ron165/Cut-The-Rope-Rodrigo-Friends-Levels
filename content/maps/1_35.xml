@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<map>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" levelName="Anormal candy" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <candy x="96" y="192" isDriven="false" candyNumber="0" />
+    <star x="224" y="160" timeout="-1" />
+    <star x="224" y="64" timeout="-1" />
+    <star x="224" y="320" timeout="-1" />
+    <candy x="96" y="352" isDriven="true" candyNumber="1" />
+    <steamTube x="64" y="160" angle="90" />
+    <bubble x="96" y="192" />
+    <grab x="96" y="288" length="120" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <target x="224" y="0" />
+    <target x="224" y="224" />
+  </layer>
+</map>

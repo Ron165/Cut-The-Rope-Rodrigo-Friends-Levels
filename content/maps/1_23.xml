@@ -1,23 +1,20 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
-    </layer>
-    <layer name="Objects">
-        <candy x="162" y="151" />
-        <target x="165" y="46" />
-        <star x="164" y="419" timeout="-1" />
-        <star x="64" y="358" timeout="-1" />
-        <star x="162" y="256" timeout="-1" />
-        <spike4 x="228" y="193" angle="90" size="4" />
-        <spike4 x="91" y="194" angle="90" size="4" />
-        <grab x="295" y="108" length="115" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="31" y="108" length="115" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="28" y="189" length="150" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="295" y="189" length="150" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="292" y="268" length="190" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <grab x="29" y="267" length="190" wheel="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" />
-        <bubble x="162" y="420" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="520" levelName="Your late wake up!" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="true" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <candy x="64" y="256" isDriven="false" candyNumber="0" />
+    <grab x="64" y="160" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <grab x="160" y="288" length="120" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <grab x="64" y="352" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <bubble x="160" y="384" />
+    <grab x="320" y="64" length="100" wheel="false" gun="false" radius="-1" moveLength="175" moveVertical="false" moveOffset="175" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" bindBulb="true" bulbNumber="0" />
+    <lightBulb x="288" y="160" litRadius="70" bulbNumber="0" />
+    <star x="160" y="128" timeout="-1" />
+    <star x="160" y="160" timeout="-1" />
+    <star x="160" y="192" timeout="-1" />
+    <target x="160" y="448" />
+  </layer>
 </map>

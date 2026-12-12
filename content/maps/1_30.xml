@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<map>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" levelName="Anty Hillish" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <grab x="0" y="128" length="65" wheel="false" gun="false" radius="-1" moveLength="320" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <candy x="32" y="192" isDriven="false" candyNumber="0" />
+    <ants x="0" y="224" path="32,64,128,32,192,128,288,192" moveSpeed="100" />
+    <bouncer2 x="32" y="64" size="2" angle="0" />
+    <transporter x="0" y="64" velocity="10" direction="forward" length="318" width="50" angle="0" type="manual" />
+    <star x="96" y="128" timeout="-1" />
+    <star x="192" y="128" timeout="-1" />
+    <star x="288" y="128" timeout="-1" />
+    <target x="128" y="416" />
+  </layer>
+</map>

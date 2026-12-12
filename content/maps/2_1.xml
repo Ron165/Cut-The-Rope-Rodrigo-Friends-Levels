@@ -1,60 +1,41 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <map>
-    <layer name="settings">
-        <map gridSize="32" width="320" height="480" />
-        <gameDesign ropePhysicsSpeed="1.0" twoParts="false" />
-    </layer>
-    <layer name="Objects">
-        <candy x="161" y="220" />
-        <target x="254" y="416" />
-        <star x="299" y="89" timeout="-1" />
-        <star x="20" y="89" timeout="-1" />
-        <star x="161" y="171" timeout="-1" />
-        <pump x="42" y="237" angle="0" />
-        <pump x="277" y="233" angle="180" />
-        <grab x="162" y="88" length="110" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" part="L" hidePath="false" />
-        <pump x="161" y="334" angle="-90" />
-        <tutorialText x="22" y="357" locale="en" text="TUTORIAL_LVL_2_1_01" width="180" />
-        <tutorial04 x="101" y="347" locale="en" angle="180" moveSpeed="100" rotateSpeed="100" />
-    </layer>
-    <layer name="Ru">
-        <tutorial04 x="104" y="350" locale="ru" angle="180" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="22" y="357" locale="ru" text="TUTORIAL_LVL_2_1_01" width="180" />
-    </layer>
-    <layer name="Fr">
-        <tutorial04 x="101" y="347" locale="fr" angle="180" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="-5" y="355" locale="fr" text="TUTORIAL_LVL_2_1_01" width="180" />
-    </layer>
-    <layer name="De">
-        <tutorial04 x="102" y="354" locale="de" angle="180" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="-17" y="360" locale="de" text="TUTORIAL_LVL_2_1_01" width="230" />
-    </layer>
-    <layer name="It">
-        <tutorial04 x="104" y="350" locale="it" angle="180" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="22" y="357" locale="it" text="TUTORIAL_LVL_2_1_01" width="180" />
-    </layer>
-    <layer name="Ja">
-        <tutorial04 x="104" y="350" locale="ja" angle="180" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="22" y="357" locale="ja" text="TUTORIAL_LVL_2_1_01" width="180" />
-    </layer>
-    <layer name="Es">
-        <tutorial04 x="104" y="350" locale="es" angle="180" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="22" y="357" locale="es" text="TUTORIAL_LVL_2_1_01" width="180" />
-    </layer>
-    <layer name="Zh">
-        <tutorial04 x="104" y="350" locale="zh" angle="180" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="22" y="357" locale="zh" text="TUTORIAL_LVL_2_1_01" width="180" />
-    </layer>
-    <layer name="Ko">
-        <tutorial04 x="104" y="350" locale="ko" angle="180" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="6" y="360" locale="ko" text="TUTORIAL_LVL_2_1_01" width="180" />
-    </layer>
-    <layer name="Br">
-        <tutorial04 x="104" y="350" locale="pt_br" angle="180" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="13" y="357" locale="pt_br" text="TUTORIAL_LVL_2_1_01" width="170" />
-    </layer>
-    <layer name="Nl">
-        <tutorial04 x="104" y="350" locale="nl" angle="180" moveSpeed="100" rotateSpeed="100" />
-        <tutorialText x="22" y="357" locale="nl" text="TUTORIAL_LVL_2_1_01" width="180" />
-    </layer>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="1440" levelName="1_7" />
+    <gameDesign ropePhysicsSpeed="1" special="0" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <target x="151" y="71" />
+    <candy x="56" y="1323" candyNumber="0" />
+    <grab x="53" y="1417" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <bubble x="56" y="1334" />
+    <grab x="149" y="1139" length="100" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <bubble x="256" y="1238" />
+    <pipe x="257" y="1127" angle="0" />
+    <gravitySwitch x="155" y="1006" />
+    <bouncer2 x="361" y="1121" size="2" angle="90" />
+    <star x="323" y="1119" timeout="-1" />
+    <pipe x="42" y="695" angle="75" />
+    <grab x="160" y="842" length="100" wheel="false" gun="true" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <bubble x="59" y="821" />
+    <star x="155" y="668" timeout="-1" />
+    <grab x="225" y="613" length="100" wheel="false" gun="false" radius="100" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="true" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <bubble x="305" y="711" />
+    <steamTube x="281" y="491" angle="-81" />
+    <sock x="41" y="390" group="0" angle="89" />
+    <sock x="311" y="328" group="0" angle="-90" />
+    <transporter x="309" y="462" velocity="10" direction="forward" length="360" width="50" angle="90" type="manual" />
+    <pump x="60" y="50" angle="90" />
+    <grab x="179" y="177" length="100" wheel="false" gun="false" radius="145" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="true" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <star x="66" y="147" timeout="-1" />
+    <pauseSwitcher x="217" y="810" />
+    <pump x="129" y="736" angle="-30" />
+    <bubble x="135" y="191" />
+    <pump x="146" y="378" angle="-90" />
+    <bubble x="50" y="237" />
+    <spike4 x="102" y="1096" angle="0" size="4" toggled="false" />
+    <spike2 x="203" y="771" angle="0" size="2" toggled="false" />
+    <spike4 x="168" y="395" angle="0" size="4" toggled="false" />
+    <spike3 x="177" y="604" angle="0" size="3" toggled="false" />
+  </layer>
 </map>

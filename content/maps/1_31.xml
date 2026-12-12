@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<map>
+  <layer name="settings">
+    <map gridSize="32" width="320" height="480" levelName="In China" />
+    <gameDesign ropePhysicsSpeed="1" twoParts="false" nightLevel="false" useMobilePhysics="true" />
+  </layer>
+  <layer name="Objects">
+    <candy x="32" y="256" isDriven="false" candyNumber="0" />
+    <star x="160" y="352" timeout="-1" />
+    <star x="256" y="256" timeout="-1" />
+    <star x="32" y="192" timeout="-1" />
+    <pipe x="32" y="352" angle="0" />
+    <pipe x="256" y="384" angle="-90" />
+    <ants x="256" y="224" path="0,-64,-224,-64" moveSpeed="100" />
+    <grab x="32" y="160" length="100" wheel="false" gun="false" radius="-1" moveLength="-1" moveVertical="false" moveOffset="0" spider="false" kickable="false" kicked="false" hidePath="false" invisible="false" breakable="true" />
+    <target x="128" y="224" />
+  </layer>
+</map>
