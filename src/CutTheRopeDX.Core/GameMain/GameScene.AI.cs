@@ -10,9 +10,9 @@ namespace CutTheRopeDX.GameMain
 {
     internal sealed partial class GameScene
     {
-        private static readonly HttpClient _aiClient = new HttpClient();
-        private float _aiTimer = 0f;
-        private bool _aiThinking = false;
+        private static readonly HttpClient _aiClient = new();
+        private float _aiTimer;
+        private bool _aiThinking;
 
         private void AtualizarIA(float delta)
         {
@@ -31,40 +31,66 @@ namespace CutTheRopeDX.GameMain
             _aiThinking = true;
             try
             {
-                // 1. Recolher cordas (normais, abelhas, rodas, pistolas, correntes, bombas)
-                var cordas = new List<object>();
-                if (bungees != null)
+                // 1. Doces (suporta 1 doce, 2 meios-doces ou vários doces)
+                var listaDoces = new List<object>();
+                if (candies != null)
                 {
-                    for (int i = 0; i < bungees.Count; i++)
+                    for (int i = 0; i < candies.Count; i++)
                     {
-                        var b = bungees[i];
-                        if (b != null && b.bungeeAnchor != null && b.tail != null && b.cut == -1)
+                        var c = candies[i];
+                        if (c != null)
                         {
-                            cordas.Add(new
+                            listaDoces.Add(new
                             {
                                 id = i,
-                                x1 = b.bungeeAnchor.pos.x,
-                                y1 = b.bungeeAnchor.pos.y,
-                                x2 = b.tail.pos.x,
-                                y2 = b.tail.pos.y,
-                                wheel = b.wheel,
-                                gun = b.gun,
-                                kickable = b.kickable,
-                                breakable = b.breakable
+                                x = c.pos.x,
+                                y = c.pos.y,
+                                tem_bolha = c.bubble != null
                             });
                         }
                     }
                 }
 
-                // 2. Recolher bolhas, almofadas, estrelas e perigos
-                var bolhas = new List<object>();
-                if (bubbles != null)
+                // 2. Om Noms (targets)
+                var listaOmNoms = new List<object>();
+                if (targets != null)
                 {
-                    for (int i = 0; i < bubbles.Count; i++)
-                        if (bubbles[i] != null && !bubbles[i].popped)
-                            bolhas.Add(new { id = i, x = bubbles[i].x, y = bubbles[i].y });
+                    for (int i = 0; i < targets.Count; i++)
+                    {
+                        var t = targets[i];
+                        if (t != null)
+                        {
+                            listaOmNoms.Add(new { id = i, x = t.x, y = t.y });
+                        }
+                    }
                 }
 
+                // 3. Cordas (normais, abelhas, rodas, pistolas, correntes, bombas)
+                var cordas = new List<object>();
+                if (bungees != null)
+                {
+                    for (int i = 0; i < bungees.Count; i++)
+                    {
+                        var g = bungees[i];
+                        if (g != null && g.rope != null && g.rope.cut == -1)
+                        {
+                            cordas.Add(new
+                            {
+                                id = i,
+                                ganchoX = g.x,
+                                ganchoY = g.y,
+                                doceX = g.rope.tail != null ? g.rope.tail.pos.x : g.x,
+                                doceY = g.rope.tail != null ? g.rope.tail.pos.y : g.y,
+                                wheel = g.wheel != null,
+                                gun = g.gun,
+                                kickable = g.kickable,
+                                breakable = g.breakable
+                            });
+                        }
+                    }
+                }
+
+                // 4. Almofadas, Estrelas, Picos, Vapores, Foguetes, Braços e Esteiras
                 var almofadas = new List<object>();
                 if (pumps != null)
                 {
@@ -89,22 +115,54 @@ namespace CutTheRopeDX.GameMain
                             picos.Add(new { x = spikes[i].x, y = spikes[i].y });
                 }
 
-                // 3. Montar o estado completo do nível
+                var vapores = new List<object>();
+                if (tubes != null)
+                {
+                    for (int i = 0; i < tubes.Count; i++)
+                        if (tubes[i] != null)
+                            vapores.Add(new { id = i, x = tubes[i].x, y = tubes[i].y });
+                }
+
+                var foguetes = new List<object>();
+                if (rockets != null)
+                {
+                    for (int i = 0; i < rockets.Count; i++)
+                        if (rockets[i] != null)
+                            foguetes.Add(new { id = i, x = rockets[i].x, y = rockets[i].y, angulo = rockets[i].rotation });
+                }
+
+                var maos = new List<object>();
+                if (hands != null)
+                {
+                    for (int i = 0; i < hands.Count; i++)
+                        if (hands[i] != null)
+                            maos.Add(new { id = i, x = hands[i].x, y = hands[i].y });
+                }
+
+                var lanternas = new List<object>();
+                if (Lantern.allLanterns != null)
+                {
+                    for (int i = 0; i < Lantern.allLanterns.Count; i++)
+                        if (Lantern.allLanterns[i] != null)
+                            lanternas.Add(new { id = i, x = Lantern.allLanterns[i].x, y = Lantern.allLanterns[i].y });
+                }
+
+                // 5. Montar JSON e enviar ao cerebro.py
                 var estado = new
                 {
-                    doce = star != null ? new { x = star.pos.x, y = star.pos.y } : null,
-                    doce_esq = starL != null ? new { x = starL.pos.x, y = starL.pos.y } : null,
-                    doce_dir = starR != null ? new { x = starR.pos.x, y = starR.pos.y } : null,
-                    om_nom = target != null ? new { x = target.x, y = target.y } : null,
+                    doces = listaDoces,
+                    om_noms = listaOmNoms,
                     estrelas,
                     cordas,
-                    bolhas,
                     almofadas,
+                    vapores,
+                    foguetes,
+                    maos,
+                    lanternas,
                     picos,
-                    gravidade = gravityButton != null ? new { x = gravityButton.x, y = gravityButton.y } : null
+                    tem_agua = waterLayer != null
                 };
 
-                // 4. Enviar para o cerebro.py
                 var json = JsonSerializer.Serialize(estado);
                 var content = new StringContent(json, Encoding.UTF8, "application/json");
                 var response = await _aiClient.PostAsync("http://localhost:5000/pensar", content);
@@ -113,24 +171,40 @@ namespace CutTheRopeDX.GameMain
                 using var doc = JsonDocument.Parse(respString);
                 string acao = doc.RootElement.GetProperty("acao").GetString() ?? "esperar";
 
-                // 5. Executar a ação no motor do jogo
+                // 6. Executar a ação através do sistema oficial de toque do jogo!
                 if (acao == "cortar_corda")
                 {
                     int id = doc.RootElement.TryGetProperty("id", out var idProp) ? idProp.GetInt32() : -1;
-                    if (bungees != null && id >= 0 && id < bungees.Count && bungees[id] != null)
+                    if (bungees != null && id >= 0 && id < bungees.Count && bungees[id]?.rope != null)
                     {
                         var g = bungees[id];
-                        Cut(null, new Vector(g.bungeeAnchor.pos.x, g.bungeeAnchor.pos.y), new Vector(g.tail.pos.x, g.tail.pos.y), false);
+                        float midX = (g.x + (g.rope.tail != null ? g.rope.tail.pos.x : g.x)) / 2f;
+                        float midY = (g.y + (g.rope.tail != null ? g.rope.tail.pos.y : g.y)) / 2f;
+
+                        // Simula um deslize do dedo a atravessar o meio da corda
+                        float sx1 = camera.WorldToScreenX(midX - 25f);
+                        float sy1 = camera.WorldToScreenY(midY);
+                        float sx2 = camera.WorldToScreenX(midX + 25f);
+                        float sy2 = camera.WorldToScreenY(midY);
+
+                        TouchDownWithIndex(sx1, sy1, 0);
+                        TouchMoveWithIndex(sx2, sy2, 0);
+                        TouchUpWithIndex(sx2, sy2, 0);
                     }
                 }
                 else if (acao == "clicar_posicao")
                 {
-                    float x = doc.RootElement.GetProperty("x").GetSingle();
-                    float y = doc.RootElement.GetProperty("y").GetSingle();
-                    
-                    // Simula um toque/clique real do jogador nas coordenadas escolhidas pela IA
-                    OnTouchDown(x, y, 0);
-                    OnTouchUp(x, y, 0);
+                    float wx = doc.RootElement.GetProperty("x").GetSingle();
+                    float wy = doc.RootElement.GetProperty("y").GetSingle();
+
+                    // Converte coordenadas do mundo para o ecrã e chama o toque oficial do Cut the Rope DX!
+                    // Isto ativa automaticamente: bolhas, almofadas, lanternas, fantasmas, gravidade,
+                    // pausa temporal, vapor, foguetes, braços mecânicos, pistolas, rodas, rato e água!
+                    float sx = camera.WorldToScreenX(wx);
+                    float sy = camera.WorldToScreenY(wy);
+
+                    TouchDownWithIndex(sx, sy, 0);
+                    TouchUpWithIndex(sx, sy, 0);
                 }
             }
             catch
